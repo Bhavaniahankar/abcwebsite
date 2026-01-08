@@ -1,0 +1,21 @@
+{
+  "hero": {
+    "title": "Welcome to ABC Institute",
+    "subtitle": "Learn Industry-Ready Skills with Expert Trainers",
+    "buttonText": "Explore Courses"
+  },
+  "features": [
+    {
+      "title": "Expert Mentors",
+      "description": "Learn from industry professionals with real-world experience."
+    },
+    {
+      "title": "Hands-on Training",
+      "description": "Practical projects and real-time applications."
+    },
+    {
+      "title": "Placement Support",
+      "description": "Resume building and interview preparation."
+    }
+  ]
+}

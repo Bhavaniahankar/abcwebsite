@@ -1,0 +1,32 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "course": "Web Development",
+      "text": "Excellent course! The instructors were knowledgeable and the curriculum was up-to-date. Highly recommended!",
+      "rating": 5
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "course": "Data Science",
+      "text": "I gained practical skills that I'm using in my job. The mentorship was invaluable.",
+      "rating": 5
+    },
+    {
+      "id": 3,
+      "name": "Mike Johnson",
+      "course": "Mobile App Development",
+      "text": "Great learning experience. The projects were challenging and real-world applicable.",
+      "rating": 4
+    },
+    {
+      "id": 4,
+      "name": "Sarah Williams",
+      "course": "Cloud Computing",
+      "text": "Very comprehensive course. I now have certifications in AWS and Azure.",
+      "rating": 5
+    }
+  ]
+}

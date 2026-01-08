@@ -1,0 +1,22 @@
+[
+  {
+    "id": "web-dev",
+    "name": "Web Development",
+    "duration": "6 Months",
+    "fees": "₹30,000",
+    "overview": "Frontend and backend web development training.",
+    "advantages": ["High demand", "Freelancing"],
+    "benefits": ["Strong portfolio", "Placement support"],
+    "curriculum": ["HTML", "CSS", "JavaScript", "React"]
+  },
+  {
+    "id": "python",
+    "name": "Python Development",
+    "duration": "6 Months",
+    "fees": "₹35,000",
+    "overview": "Complete Python full stack training.",
+    "advantages": ["Automation", "AI foundation"],
+    "benefits": ["Backend skills"],
+    "curriculum": ["Python Basics", "Django", "APIs"]
+  }
+]
